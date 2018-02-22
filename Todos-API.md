@@ -96,7 +96,21 @@ response:
 }
 ```
 
-#### 七、更新任务列表排序 (`url: http://127.0.0.1:3000/server/updateSort`)
+#### 七、获取已完成任务列表 (`url: http://127.0.0.1:3000/server/getTodosFinished`)
+request:
+```
+{}
+```
+response:
+```
+{
+    "success": true,
+    "data":["任务列表信息"],
+    "mag": ""
+}
+```
+
+#### 八、更新任务列表排序 (`url: http://127.0.0.1:3000/server/updateSort`)
 request:
 ```
 {
