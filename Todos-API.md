@@ -126,3 +126,34 @@ response:
 }
 ```
 
+#### 九、完成任务 (`url: http://127.0.0.1:3000/server/finishTodos`)
+request:
+```
+{
+    "id": "要完成的任务_id",
+}
+```
+response:
+```
+{
+    "success": true,
+    "data":"",
+    "mag": ""
+}
+```
+
+#### 十、删除任务 (`url: http://127.0.0.1:3000/server/deleteTodos`)
+request:
+```
+{
+    "id": "要删除的任务_id",
+}
+```
+response:
+```
+{
+    "success": true,
+    "data":"",
+    "mag": ""
+}
+```
